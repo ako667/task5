@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Отступы */
+h2, h3, h4 {
+  margin-top: 20px;
+}
+
+/* Media queries для шрифтов и отступов */
+@media (max-width: 600px) {
+  h2 {
+    font-size: 20px;
+  }
+  .card-text {
+    font-size: 14px;
+  }
+  footer {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 992px) {
+  h2 {
+    font-size: 24px;
+  }
+  .card-text {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 993px) {
+  h2 {
+    font-size: 28px;
+  }
+  .card-text {
+    font-size: 18px;
+  }
+}
